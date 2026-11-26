@@ -1,5 +1,5 @@
 import type { User } from "@/entities/user";
-import { API } from "@/shared/api";
+import { API } from "@/shared/api/client";
 import { API_ENDPOINTS } from "@/shared/api/endpoints";
 
 export interface PasswordChangeset {

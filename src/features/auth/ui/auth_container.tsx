@@ -4,7 +4,7 @@ import { SignUpForm } from "./sign_up_form";
 import './auth_container.css'
 import { useLocation } from "preact-iso";
 import { signIn, signUp, type AuthCredentials, type SignUpData } from "../api/auth.api";
-import { Notification } from "@/shared/ui";
+import { Notification } from "@/shared/ui/notification";
 
 type CurrentForm = 'signin' | 'signup';
 

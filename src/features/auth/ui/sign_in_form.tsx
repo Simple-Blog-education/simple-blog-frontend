@@ -1,6 +1,10 @@
 import { useState } from "preact/hooks";
 import type { AuthCredentials } from "../api/auth.api";
-import { Button, Checkbox, Input, Text, Notification } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Checkbox } from "@/shared/ui/checkbox";
+import { Input } from "@/shared/ui/input";
+import { Text } from "@/shared/ui/text";
+import { Notification } from "@/shared/ui/notification";
 import { usePasswordVisibility } from "../hooks/use_password_visibility";
 
 interface SignInFormProps {

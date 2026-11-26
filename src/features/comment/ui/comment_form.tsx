@@ -1,7 +1,8 @@
 import type { UUIDv4 } from "@/shared/lib/uuid";
 import { useState } from "preact/hooks";
 import { useCommentForm } from "../hooks/use_comment_form";
-import { Button, Notification } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Notification } from "@/shared/ui/notification";
 import { Textarea } from "@/shared/ui/textarea";
 
 import './comment_form.css'

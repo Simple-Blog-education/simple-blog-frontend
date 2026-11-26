@@ -1,4 +1,4 @@
-import { Text } from "@/shared/ui";
+import { Text } from "@/shared/ui/text";
 import type { User } from "../user.types";
 import { formatCommentDate } from "@/shared/lib/format_post_date";
 

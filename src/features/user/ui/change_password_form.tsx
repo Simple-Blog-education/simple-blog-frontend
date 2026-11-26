@@ -1,4 +1,6 @@
-import { Button, Input, Notification } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Input } from "@/shared/ui/input";
+import { Notification } from "@/shared/ui/notification";
 import { useState } from "preact/hooks";
 import { useChangePassword } from "../hooks/use_change_password";
 

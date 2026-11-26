@@ -1,4 +1,4 @@
-import { Text } from "../text/text";
+import { Text } from "./text";
 import './select.css'
 export interface SelectOption {
     value: string | number;

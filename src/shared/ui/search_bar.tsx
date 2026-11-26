@@ -1,6 +1,6 @@
 import { useEffect, useState } from "preact/hooks";
-import { Button } from "../button";
-import { Input } from "../input";
+import { Button } from "./button";
+import { Input } from "./input";
 
 import './search_bar.css';
 

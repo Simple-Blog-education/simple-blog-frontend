@@ -1,6 +1,7 @@
 import { useLocation } from "preact-iso";
 import { useDeletePost } from "../hooks/use_delete_post";
-import { Button, Notification } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Notification } from "@/shared/ui/notification";
 import type { UUIDv4 } from "@/shared/lib/uuid";
 
 export function DeletePostButton({ postId }: { postId: UUIDv4 }) {

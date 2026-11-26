@@ -2,7 +2,8 @@ import { useRef, useState } from "preact/hooks";
 import { useUploadAvatar } from "../hooks/use_upload_avatar";
 import { currentUser } from "@/features/auth";
 import { UserAvatar } from "@/shared/ui/user_avatar";
-import { Button, Notification } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Notification } from "@/shared/ui/notification";
 
 import './avatar_uploader.css';
 

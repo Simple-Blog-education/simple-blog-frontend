@@ -3,7 +3,11 @@ import { useLocation } from "preact-iso";
 import { useEffect, useState } from "preact/hooks";
 import { usePostForm } from "../hooks/use_post_form";
 import { currentUser } from "@/features/auth";
-import { Button, Input, Markdown, Notification, Text } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Input } from "@/shared/ui/input";
+import { Markdown } from "@/shared/ui/markdown/markdown";
+import { Notification } from "@/shared/ui/notification";
+import { Text } from "@/shared/ui/text";
 
 import './post_form.css'
 import { Textarea } from "@/shared/ui/textarea";

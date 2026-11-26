@@ -1,5 +1,5 @@
 import { setUser } from "@/features/auth/model/auth.store"
-import { API } from "@/shared/api"
+import { API } from "@/shared/api/client"
 import type { User } from "@/entities/user"
 import type { UUIDv4 } from "@/shared/lib/uuid"
 import { API_ENDPOINTS } from "@/shared/api/endpoints"

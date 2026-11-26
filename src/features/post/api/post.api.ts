@@ -1,4 +1,4 @@
-import { API } from "@/shared/api";
+import { API } from "@/shared/api/client";
 import type { NewPost, Post } from "@/entities/post";
 import type { UUIDv4 } from "@/shared/lib/uuid";
 import type { PostChangeset, PostPaginatedResponse } from "@/entities/post/post.types";

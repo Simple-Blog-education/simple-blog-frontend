@@ -1,5 +1,5 @@
 import { currentUser } from "@/features/auth";
-import { API } from "@/shared/api";
+import { API } from "@/shared/api/client";
 import { createAsyncAction } from "@/shared/lib/create_async_action";
 import { useEffect } from "preact/hooks";
 

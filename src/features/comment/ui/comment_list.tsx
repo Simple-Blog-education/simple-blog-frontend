@@ -3,7 +3,10 @@ import "./comment_list.css"
 import { useEffect } from "preact/hooks";
 import { useComments } from "../hooks/use_comments";
 import type { UUIDv4 } from "@/shared/lib/uuid";
-import { Button, Pagination, Text, Notification } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Pagination } from "@/shared/ui/pagination";
+import { Text } from "@/shared/ui/text";
+import { Notification } from "@/shared/ui/notification";
 import { CommentLikeButton } from "@/features/like";
 export function CommentList({ post_id, user_id }: { post_id?: UUIDv4, user_id?: UUIDv4 }) {
     if (!post_id && !user_id) return <Text>Ошибка загрузки списка комментариев</Text>

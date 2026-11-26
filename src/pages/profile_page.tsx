@@ -2,7 +2,10 @@ import { UserInfo } from "@/entities/user/ui/user_info";
 import { currentUser } from "@/features/auth";
 import { CommentList } from "@/features/comment/ui/comment_list";
 import { useUser } from "@/features/user/hooks/use_user";
-import { AppLink, Heading, Text, Notification } from "@/shared/ui";
+import { AppLink } from "@/shared/ui/app_link";
+import { Heading } from "@/shared/ui/heading";
+import { Text } from "@/shared/ui/text";
+import { Notification } from "@/shared/ui/notification";
 import { useRoute } from "preact-iso";
 import { useEffect } from "preact/hooks";
 import './profile_page.css'

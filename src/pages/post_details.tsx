@@ -1,10 +1,15 @@
 import { useEffect } from "preact/hooks";
 import { useLocation, useRoute } from "preact-iso";
 import './post_details.css'
-import { AppLink, Heading, Markdown, UserAvatar } from "@/shared/ui";
+import { AppLink } from "@/shared/ui/app_link";
+import { Heading } from "@/shared/ui/heading";
+import { Markdown } from "@/shared/ui/markdown/markdown";
+import { UserAvatar } from "@/shared/ui/user_avatar";
 import { usePost } from "@/features/post";
 import type { UUIDv4 } from "@/shared/lib/uuid";
-import { Text, Notification, Button } from "@/shared/ui";
+import { Text } from "@/shared/ui/text";
+import { Notification } from "@/shared/ui/notification";
+import { Button } from "@/shared/ui/button";
 import { formatPostDate } from "@/shared/lib/format_post_date";
 import { CommentList } from "@/features/comment/ui/comment_list";
 import { CommentForm } from "@/features/comment/ui/comment_form";

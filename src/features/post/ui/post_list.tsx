@@ -3,7 +3,9 @@ import { usePosts } from "../hooks/use_posts";
 import { PostCard } from "@/entities/post";
 import './post_list.css'
 import { Button } from "@/shared/ui/button";
-import { Notification, Pagination, SearchBar } from "@/shared/ui";
+import { Notification } from "@/shared/ui/notification";
+import { Pagination } from "@/shared/ui/pagination";
+import { SearchBar } from "@/shared/ui/search_bar";
 import { PostLikeButton } from "@/features/like";
 
 

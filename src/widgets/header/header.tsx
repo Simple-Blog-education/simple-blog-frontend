@@ -1,6 +1,6 @@
 import { currentUser, isAuthenticated, logout } from "@/features/auth";
-import { AppLink } from "@/shared/ui";
-import { Button } from "@/shared/ui";
+import { AppLink } from "@/shared/ui/app_link";
+import { Button } from "@/shared/ui/button";
 import "./header.css"
 import { UserAvatar } from "@/shared/ui/user_avatar";
 export function Header() {

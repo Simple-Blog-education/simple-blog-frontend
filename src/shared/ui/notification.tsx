@@ -1,5 +1,5 @@
 import { cn } from "@/shared/lib/cn"
-import { Text } from "../text/text";
+import { Text } from "./text";
 
 import './notification.css';
 

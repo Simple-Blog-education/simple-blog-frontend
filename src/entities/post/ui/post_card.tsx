@@ -1,4 +1,5 @@
-import { AppLink, Heading } from '@/shared/ui';
+import { AppLink } from '@/shared/ui/app_link';
+import { Heading } from '@/shared/ui/heading';
 import type { Post } from '@/entities/post'
 import './post_card.css';
 import { Text } from '@/shared/ui/text';

@@ -1,5 +1,5 @@
 import { currentUser } from "@/features/auth";
-import { API } from "@/shared/api";
+import { API } from "@/shared/api/client";
 import { API_ENDPOINTS } from "@/shared/api/endpoints";
 import type { UUIDv4 } from "@/shared/lib/uuid";
 

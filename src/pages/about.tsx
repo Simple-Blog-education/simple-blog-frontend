@@ -1,4 +1,5 @@
-import { Heading, Text } from "@/shared/ui";
+import { Heading } from "@/shared/ui/heading";
+import { Text } from "@/shared/ui/text";
 import "./about.css";
 
 export function About() {

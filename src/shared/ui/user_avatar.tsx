@@ -2,7 +2,7 @@ import type { User } from "@/entities/user";
 import { cn } from "@/shared/lib/cn";
 
 import './user_avatar.css';
-import { API } from "@/shared/api";
+import { API } from "@/shared/api/client";
 
 interface UserAvatarProps {
     user: Pick<User, 'username' | 'avatar_url'> | null;

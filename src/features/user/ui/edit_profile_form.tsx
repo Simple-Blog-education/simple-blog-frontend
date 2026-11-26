@@ -1,4 +1,7 @@
-import { Button, Input, Notification, Text } from "@/shared/ui";
+import { Button } from "@/shared/ui/button";
+import { Input } from "@/shared/ui/input";
+import { Notification } from "@/shared/ui/notification";
+import { Text } from "@/shared/ui/text";
 import { useEffect, useState } from "preact/hooks";
 import { useProfileForm } from "../hooks/use_profile_form";
 import { AvatarUploader } from "./avatar_uploader";

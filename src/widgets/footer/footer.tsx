@@ -1,8 +1,9 @@
-import { AppLink, type SelectOption } from '@/shared/ui'
-import { Text } from '@/shared/ui'
-import { Select } from '@/shared/ui'
+import { AppLink } from '@/shared/ui/app_link'
+import { type SelectOption } from '@/shared/ui/select'
+import { Text } from '@/shared/ui/text'
+import { Select } from '@/shared/ui/select'
 import './footer.css'
-import { useTheme, type Theme } from '@/shared/hooks/useTheme'
+import { useTheme, type Theme } from '@/shared/hooks/use_theme'
 
 export function Footer() {
 

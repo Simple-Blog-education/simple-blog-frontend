@@ -1,13 +1,13 @@
 import "./styles/global.css";
 import { ErrorBoundary, LocationProvider, Route, Router } from "preact-iso";
-import { NotFound } from "./routes";
+import { NotFound } from "./routes/not_found";
 import { BaseLayout } from "./layouts/base_layout";
 import { AboutPage, AuthPage, PostsPage, PostViewPage, EditPostPage, CreatePostPage, ProfilePage, EditProfilePage, ChangePasswordPage } from "@/pages";
 import { currentUser, isAuthenticated } from "@/features/auth";
 import { getCurrentUser } from "@/features/auth/api/auth.api";
 import { useEffect } from "preact/hooks";
-import { ProtectedRoute } from "@/shared/ui";
-import { AdminRoute } from "@/shared/ui/admin_route/admin_route";
+import { ProtectedRoute } from "@/shared/ui/routes/protected_route";
+import { AdminRoute } from "@/shared/ui/routes/admin_route";
 
 function wrapWithLayout(Component: any) {
   return (props: any) => (
