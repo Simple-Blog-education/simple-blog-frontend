@@ -2,7 +2,7 @@ import { useEffect } from "preact/hooks";
 import { usePosts } from "../hooks/use_posts";
 import { PostCard } from "@/entities/post";
 import './post_list.css'
-import { Button } from "@/shared/ui/button/button";
+import { Button } from "@/shared/ui/button";
 import { Notification, Pagination, SearchBar } from "@/shared/ui";
 import { PostLikeButton } from "@/features/like";
 

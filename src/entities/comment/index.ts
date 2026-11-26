@@ -1,1 +1,1 @@
-export type { Comment, NewComment } from './model/comment.types'
+export type { Comment, NewComment } from './comment.types'

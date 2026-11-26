@@ -2,7 +2,7 @@ import type { NewPost } from "@/entities/post";
 import { createAsyncAction } from "@/shared/lib/create_async_action";
 import * as postApi from '../api/post.api';
 import { useEffect } from "preact/hooks";
-import type { PostChangeset } from "@/entities/post/model/post.types";
+import type { PostChangeset } from "@/entities/post/post.types";
 import { signal } from "@preact/signals";
 import type { UUIDv4 } from "@/shared/lib/uuid";
 

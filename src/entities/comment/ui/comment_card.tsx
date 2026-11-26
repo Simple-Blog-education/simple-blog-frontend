@@ -1,6 +1,6 @@
 import { Text } from "@/shared/ui";
 import './comment_card.css'
-import type { Comment } from "../model/comment.types";
+import type { Comment } from "../comment.types";
 import { formatCommentDate } from "@/shared/lib/format_post_date";
 import type { ComponentChildren } from "preact";
 export function CommentCard({ comment, actionsSlot }: { comment: Comment, actionsSlot?: ComponentChildren }) {

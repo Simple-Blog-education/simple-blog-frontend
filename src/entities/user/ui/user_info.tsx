@@ -1,5 +1,5 @@
 import { Text } from "@/shared/ui";
-import type { User } from "../model/user.types";
+import type { User } from "../user.types";
 import { formatCommentDate } from "@/shared/lib/format_post_date";
 
 interface UserInfoParams {

@@ -1,5 +1,5 @@
-import { Button } from "../button/button"
-import { Icon } from "../icon/icon"
+import { Button } from "./button"
+import { Icon } from "./icons"
 
 import './like_button.css';
 

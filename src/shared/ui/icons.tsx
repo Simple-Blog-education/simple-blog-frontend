@@ -1,3 +1,23 @@
+import type { ComponentChildren } from "preact";
+
+type IconName = 'heart';
+
+interface IconProps {
+    name: IconName;
+    size?: number;
+    className?: string;
+    filled?: boolean;
+}
+
+const icons: Record<IconName, (props: any) => ComponentChildren> = {
+    heart: Heart
+}
+
+export function Icon({ name, size = 16, className, filled }: IconProps) {
+    const IconComponent = icons[name];
+    return <IconComponent size={size} class={className} filled={filled} />
+}
+
 export function Heart({ size = 16, filled = false }: { size?: number; class?: string; filled?: boolean }) {
     return (
         <svg

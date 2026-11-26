@@ -1,6 +1,6 @@
 import type { UUIDv4 } from "@/shared/lib/uuid";
 import { useLikePost } from "../hooks/use_like_post";
-import { LikeButton } from "@/shared/ui/like_button/like_button";
+import { LikeButton } from "@/shared/ui/like_button";
 
 interface PostLikeButtonProps {
     postId: UUIDv4,

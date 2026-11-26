@@ -2,7 +2,7 @@ import { currentUser, isAuthenticated, logout } from "@/features/auth";
 import { AppLink } from "@/shared/ui";
 import { Button } from "@/shared/ui";
 import "./header.css"
-import { UserAvatar } from "@/shared/ui/user_avatar/user_avatar";
+import { UserAvatar } from "@/shared/ui/user_avatar";
 export function Header() {
     let authorized = isAuthenticated.value;
     return <>

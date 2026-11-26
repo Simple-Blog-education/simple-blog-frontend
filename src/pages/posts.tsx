@@ -1,4 +1,4 @@
-import { Heading } from '@/shared/ui/heading/heading';
+import { Heading } from '@/shared/ui/heading';
 import { PostList } from "@/features/post/ui/post_list";
 import './posts.css'
 import { Button } from '@/shared/ui';

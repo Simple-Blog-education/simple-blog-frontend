@@ -1,5 +1,5 @@
 import type { NewComment } from "@/entities/comment";
-import type { CommentPaginatedResponse } from "@/entities/comment/model/comment.types";
+import type { CommentPaginatedResponse } from "@/entities/comment/comment.types";
 import { API } from "@/shared/api";
 import { API_ENDPOINTS } from "@/shared/api/endpoints";
 import type { UUIDv4 } from "@/shared/lib/uuid";

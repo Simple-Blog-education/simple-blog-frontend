@@ -1,10 +1,10 @@
 import { AppLink, Heading } from '@/shared/ui';
 import type { Post } from '@/entities/post'
 import './post_card.css';
-import { Text } from '@/shared/ui/text/text';
+import { Text } from '@/shared/ui/text';
 import { stripMarkdown } from '@/shared/lib/strip_markdown';
 import type { ComponentChildren } from 'preact';
-import { UserAvatar } from '@/shared/ui/user_avatar/user_avatar';
+import { UserAvatar } from '@/shared/ui/user_avatar';
 
 export function PostCard({ post, actionsSlot }: { post: Post, actionsSlot?: ComponentChildren }) {
     const isEdited = post.create_date.getTime() !== post.edit_date.getTime();

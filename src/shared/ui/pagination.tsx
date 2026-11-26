@@ -1,4 +1,4 @@
-import { Button } from "../button/button";
+import { Button } from "./button";
 
 interface PaginationProps {
     currentPage: number,

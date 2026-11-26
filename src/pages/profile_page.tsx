@@ -6,7 +6,7 @@ import { AppLink, Heading, Text, Notification } from "@/shared/ui";
 import { useRoute } from "preact-iso";
 import { useEffect } from "preact/hooks";
 import './profile_page.css'
-import { UserAvatar } from "@/shared/ui/user_avatar/user_avatar";
+import { UserAvatar } from "@/shared/ui/user_avatar";
 
 export function ProfilePage() {
     const { user, loadUser, loading, error } = useUser();

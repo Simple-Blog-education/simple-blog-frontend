@@ -1,7 +1,7 @@
 import { API } from "@/shared/api";
 import type { NewPost, Post } from "@/entities/post";
 import type { UUIDv4 } from "@/shared/lib/uuid";
-import type { PostChangeset, PostPaginatedResponse } from "@/entities/post/model/post.types";
+import type { PostChangeset, PostPaginatedResponse } from "@/entities/post/post.types";
 import { API_ENDPOINTS } from "@/shared/api/endpoints";
 
 export interface PostSearchParams {

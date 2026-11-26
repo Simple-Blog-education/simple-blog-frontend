@@ -6,7 +6,7 @@ import { currentUser } from "@/features/auth";
 import { Button, Input, Markdown, Notification, Text } from "@/shared/ui";
 
 import './post_form.css'
-import { Textarea } from "@/shared/ui/textarea/textarea";
+import { Textarea } from "@/shared/ui/textarea";
 
 interface PostFormProps {
     postId: UUIDv4 | null

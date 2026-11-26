@@ -1,5 +1,5 @@
 import type { UUIDv4 } from "@/shared/lib/uuid";
-import { LikeButton } from "@/shared/ui/like_button/like_button";
+import { LikeButton } from "@/shared/ui/like_button";
 import { useLikeComment } from "../hooks/use_like_comment";
 
 interface CommentLikeButtonProps {
